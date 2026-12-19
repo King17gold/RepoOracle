@@ -10,6 +10,8 @@ comes back with **exact file + line citations** you can click to see the code.
 
 Built for the **SubQ Savant Contextmaxxing Competition**.
 
+**Live demo:** https://repooracle.vercel.app · **Repo:** https://github.com/King17gold/RepoOracle
+
 
 ## Screenshots
 

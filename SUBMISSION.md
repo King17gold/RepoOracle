@@ -8,8 +8,8 @@ they bring their own key.
 **Title:** RepoOracle — ask the whole repository, not a retrieved slice of it
 
 **Links**
-- Live demo: [YOUR DEPLOYED URL]
-- GitHub repo: [YOUR GITHUB URL]
+- Live demo: https://repooracle.vercel.app
+- GitHub repo: https://github.com/King17gold/RepoOracle
 - Demo video: [YOUR VIDEO URL]
 - Note: bring your own SubQ API key (paste it in Settings — it stays in your
   browser and is sent only to api.subq.ai).
